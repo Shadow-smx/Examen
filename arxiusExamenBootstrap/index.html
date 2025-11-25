@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="ca">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>INS Barres i Ones - SMX</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+  </head>
+  <body>
+
+    <!-- HEADER -->
+    <header>
+      <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+          <a class="navbar-brand" href="#">INS Barres i Ones</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item"><a class="nav-link" href="index.html">Inici</a></li>
+              <div class="dropdown open">
+                <a
+                  class="btn btn-secondary dropdown-toggle"
+                  type="button"
+                  id="triggerId"
+                  data-bs-toggle="dropdown"
+                  aria-haspopup="true"
+                  aria-expanded="false"
+                >
+                  SMX 1r - Mòduls
+                </a>
+                <div class="dropdown-menu" aria-labelledby="triggerId">
+                  <a class="dropdown-item" href="#">M1</a>
+                  <a class="dropdown-item" href="#">M2</a>
+                  <a class="dropdown-item" href="#">M3</a>
+                  <a class="dropdown-item" href="#">M5</a>
+                  <a class="dropdown-item" href="#">M8</a>
+                  <a class="dropdown-item" href="#">M9</a>
+                  <a class="dropdown-item" href="#">M13</a>
+                  <a class="dropdown-item" href="#">M14</a>
+                </div>
+              </div>
+              <br>
+              <div class="dropdown open">
+                <a
+                  class="btn btn-secondary dropdown-toggle"
+                  type="button"
+                  id="triggerId"
+                  data-bs-toggle="dropdown"
+                  aria-haspopup="true"
+                  aria-expanded="false"
+                >
+                  SMX 2n - Mòduls
+                </a>
+                <div class="dropdown-menu" aria-labelledby="triggerId">
+                  <a class="dropdown-item" href="#">M4</a>
+                  <a class="dropdown-item" href="#">M6</a>
+                  <a class="dropdown-item" href="#">M7</a>
+                  <a class="dropdown-item" href="#">M10</a>
+                  <a class="dropdown-item" href="#">M11b</a>
+                  <a class="dropdown-item" href="#">M12</a>
+                  <a class="dropdown-item" href="#">M15</a>
+                </div>
+              </div>
+              
+              <li class="nav-item"><a class="nav-link" href="#contacte">Contacte</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container">
+        <h1 class="display-5 fw-bold">CFGM - SMX | INS Barres i Ones - Badalona</h1>
+        <p class="lead">Aprendre, Codi, Créixer</p>
+      </div>
+    </section>
+
+    <!-- SERVEIS / CARDS -->
+    <section id="mòduls" class="py-5">
+      <div class="container">
+        <h2 class="text-center mb-5 fw-bold">Serveis Mecànics</h2>
+        <div class="row g-4">
+
+          <div class="col-md-6">
+            <div class="card class-card h-100 shadow-sm">
+              <img src="img/M4.jpg" class="card-img-top" alt="Reparació de motors">
+              <div class="card-body text-center">
+                <h5 class="card-title fw-bold">M4 - SISTEMES OPERATIUS EN XARXA</h5>
+                <p class="card-text">Un sistema operatiu especialitzat dissenyat per gestionar recursos, serveis i connectivitat dins d'una xarxa d'àrea local (LAN) o xarxa d'àrea àmplia (WAN).</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="card class-card h-100 shadow-sm">
+              <img src="img/M7.jpg" class="card-img-top" alt="Manteniment complet">
+              <div class="card-body text-center">
+                <h5 class="card-title fw-bold">M7 - SERVEIS EN XARXA</h5>
+                <p class="card-text">Aquesta assignatura es centra en els diversos serveis que operen a través d'una xarxa informàtica.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="card class-card h-100 shadow-sm">
+              <img src="img/M12.jpg" class="card-img-top" alt="Reparació de motors">
+              <div class="card-body text-center">
+                <h5 class="card-title fw-bold">M12 - PROJECTE INTERMODULAR</h5>
+                <p class="card-text">Es tracta d'un curs pràctic i basat en projectes on els estudiants apliquen els coneixements i habilitats adquirits en diversos mòduls per completar un projecte únic i complet.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="card class-card h-100 shadow-sm">
+              <img src="img/M15.jpg" class="card-img-top" alt="Manteniment complet">
+              <div class="card-body text-center">
+                <h5 class="card-title fw-bold">M15 - INTRODUCCIÓ A LA PROGRAMACIÓ</h5>
+                <p class="card-text">Es tracta d'una assignatura fundacional que ensenya als alumnes els conceptes i principis bàsics de la programació informàtica.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERIA / CARROUSSEL -->
+    <section id="galeria" class="py-5 bg-light">
+      <div class="container">
+        <h2 class="text-center mb-4 fw-bold">Galeria</h2>
+        
+        <div id="carouselMotorPro" class="carousel slide mb-2" data-bs-ride="carousel">
+          <div class="carousel-inner">
+            <div class="carousel-item active"><img src="img/M4.jpg" class="d-block w-100" alt="M4"></div>
+            <div class="carousel-item"><img src="img/M7.jpg" class="d-block w-100" alt="M7"></div>
+            <div class="carousel-item"><img src="img/M10_.jpg" class="d-block w-100" alt="M10"></div>
+            <div class="carousel-item"><img src="img/M15.jpg" class="d-block w-100" alt="M15"></div>
+            <div class="carousel-item"><img src="img/M12.jpg" class="d-block w-100" alt="M12"></div>
+          </div>
+
+          <button class="carousel-control-prev" type="button" data-bs-target="#carouselINS" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#carouselINS" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+          </button>
+        </div>
+
+        <div class="carousel-thumbnails d-flex justify-content-center gap-2">
+          <img src="img/M4.jpg" class="active" data-bs-target="#carouselMotorPro" data-bs-slide-to="0">
+          <img src="img/M7.jpg" data-bs-target="#carouselMotorPro" data-bs-slide-to="1">
+          <img src="img/M10_.jpg" data-bs-target="#carouselMotorPro" data-bs-slide-to="2">
+          <img src="img/M15.jpg" data-bs-target="#carouselMotorPro" data-bs-slide-to="3">
+          <img src="img/M12.jpg" data-bs-target="#carouselMotorPro" data-bs-slide-to="4">
+        </div>
+      </div>
+    </section>
+
+    <!-- FORMULARI DE CONTACTE -->
+    <section id="contacte" class="py-5">
+      <div class="container">
+        <h2 class="text-center mb-4 fw-bold">Contacta amb nosaltres</h2>
+          <form action="https://formspree.io/f/xvgvjvnk" method="POST">
+            <div class="mb-3">
+              <label for="name" class="form-label">Nom</label>
+              <input type="text" class="form-control" name="name" placeholder="Escriu el teu nom" required>
+            </div>
+            
+            <div class="row">
+              <div class="col-md-6 mb-3"> 
+              <label for="email" class="form-label">Correu electrònic</label>
+              <input type="email" class="form-control" name="email" placeholder="nom@exemple.com" required>
+            </div>
+            
+            <div class="col-md-6 mb-3">
+              <label for="tel" class="form-label">Telèfon</label>
+              <input type="text" class="form-control" name="tel" placeholder="+34 123 123 123" required>
+            </div>
+          </div>
+
+          <div class="mb-3">
+            <label for="message" class="form-label">Message</label>
+            <textarea class="form-control" id="message" rows="4" placeholder="Escriu el teu missatge aquí..." required></textarea>
+          </div>
+          
+          <div class="d-grid">
+            <button id="submit" type="submit" class="btn w-100 fw-bold">Enviar</button>
+          </div>
+        </form> 
+      </div>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="container">
+        <p class="mb-0"><strong>INS Barres i Ones</strong> · Dil Shair</p>
+        <p class="mb-0">Tel: 93 555 12 34 · correu: info@barresiones.cat</p>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      const thumbnails = document.querySelectorAll('.carousel-thumbnails img');
+      thumbnails.forEach((thumb, index) => {
+        thumb.addEventListener('click', () => {
+          const carousel = new bootstrap.Carousel(document.getElementById('carouselMotorPro'));
+          carousel.to(index);
+          thumbnails.forEach(t => t.classList.remove('active'));
+          thumb.classList.add('active');
+        });
+      });
+    </script>
+
+  </body>
+</html>
+
+
+
+
+
